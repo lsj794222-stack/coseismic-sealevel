@@ -1,0 +1,29 @@
+# Output (reproducible from code)
+output/
+
+# Processed data (reproducible)
+data/processed/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Old/unused code
+code/nature_analysis.py
+code/nature_v2.py
+code/cell01_station_metadata.py
+code/ed_table1.py
+code/ed_table1_word.py
+code/ed_table2.py
+code/ed_fig2.py
+code/ed_fig6_met.py
+code/fig03_agitation.py
+code/ed_table2_check.py
+code/check_files.py
+code/efig2.py
+code/make_readme.py
